@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tolibboyev Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9e7f3;
+    color: #17213b;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+
+header {
+    width: 100%;
+    height: 55px;
+}
+
+.navbar {
+    width: 390px;
+    max-width: 90%;
+    height: 55px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 9px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #ef4762;
+}
+
+.nav-links .active {
+    background: #ef4762;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+
+
+.home {
+    height: calc(100vh - 55px);
+    min-height: 650px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.hero {
+    text-align: center;
+    margin-top: -50px;
+}
+
+.avatar,
+.big-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #4ca6e8;
+}
+
+.avatar {
+    width: 72px;
+    height: 72px;
+    margin: auto;
+}
+
+.avatar span {
+    font-size: 45px;
+}
+
+.hero h1 {
+    margin-top: 18px;
+    font-size: 18px;
+}
+
+.hero p {
+    font-size: 8px;
+    margin-top: 8px;
+}
+
+.hero p span {
+    color: #ef4762;
+}
+
+.social {
+    margin: 13px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social a {
+    font-size: 11px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ef4762;
+    color: white;
+
+    padding: 7px 20px;
+    border-radius: 20px;
+
+    font-size: 9px;
+}
+
+.scroll {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 5px;
+
+    font-size: 8px;
+}
+
+.scroll i {
+    font-size: 13px;
+}
+
+
+.section {
+    width: 440px;
+    max-width: 90%;
+    margin: auto;
+    padding: 70px 0;
+}
+
+.section h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.big-avatar {
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+}
+
+.big-avatar span {
+    font-size: 60px;
+}
+
+.about-box {
+    width: 100%;
+    min-height: 135px;
+
+    background: white;
+    border-radius: 10px;
+
+    padding: 18px;
+
+    display: flex;
+    gap: 20px;
+}
+
+.about-text {
+    width: 55%;
+    font-size: 8px;
+    line-height: 1.8;
+}
+
+.about-text p:first-child {
+    margin-bottom: 5px;
+}
+
+.skills {
+    width: 45%;
+}
+
+.skill {
+    margin-bottom: 11px;
+}
+
+.skill > div:first-child {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 7px;
+    margin-bottom: 5px;
+}
+
+.line {
+    height: 4px;
+    background: #d9d9df;
+    border-radius: 5px;
+}
+
+.line span {
+    display: block;
+    height: 100%;
+    background: #2687d8;
+    border-radius: 5px;
+}
+
+
+
+.stats {
+    margin-top: 25px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+}
+
+.stats div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.stats i {
+    font-size: 14px;
+    color: #8790a5;
+}
+
+.stats strong {
+    font-size: 12px;
+}
+
+.stats small {
+    font-size: 7px;
+}
+
+
+.services {
+    padding-top: 30px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+}
+
+.service-card {
+    height: 160px;
+
+    border-radius: 10px;
+    padding: 20px 15px;
+
+    color: white;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.blue {
+    background: #087ed0;
+}
+
+.yellow {
+    background: #ffba00;
+}
+
+.red {
+    background: #eb4961;
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255,255,255,.3);
+    border-radius: 12px;
+
+    margin-bottom: 12px;
+
+    font-size: 25px;
+}
+
+
+
+.service-card h3 {
+    font-size: 10px;
+    margin-bottom: 8px;
+}
+
+.service-card p {
+    font-size: 7px;
+    line-height: 1.6;
+}
+
+.custom {
+    text-align: center;
+    font-size: 7px;
+    margin-top: 15px;
+}
+
+.custom a {
+    color: #ef4762;
+}
+
+
+
+.portfolio {
+    padding-top: 50px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.portfolio-item {
+    background: white;
+    padding: 10px;
+    height: 145px;
+}
+
+.project {
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.project1 {
+    background:
+        linear-gradient(
+            rgba(0,0,0,.4),
+            rgba(0,0,0,.4)
+        ),
+        linear-gradient(135deg, #1e3d4f, #bd8d56);
+}
+
+.project2 {
+    background:
+        linear-gradient(
+            135deg,
+            #e7f5ff,
+            #83c5f4
+        );
+}
+
+.project3 {
+    background:
+        linear-gradient(
+            135deg,
+            #d786f7,
+            #6841a8
+        );
+}
+
+.project-content {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.project h3 {
+    font-size: 12px;
+}
+
+.project p {
+    font-size: 8px;
+    margin: 7px 0;
+}
+
+.project button {
+    border: none;
+    background: #ef4762;
+    color: white;
+
+    padding: 5px 12px;
+    border-radius: 15px;
+
+    font-size: 7px;
+}
+
+
+.contact {
+    padding-top: 80px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 35px;
+}
+
+.contact-info {
+    font-size: 8px;
+    line-height: 2;
+}
+
+.contact-info h4 {
+    margin-top: 10px;
+    font-size: 8px;
+}
+
+.contact-info i {
+    margin-right: 5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+textarea {
+    width: 100%;
+
+    border: none;
+    border-bottom: 1px solid #9a9aab;
+
+    background: transparent;
+
+    padding: 12px 0;
+
+    outline: none;
+
+    font-size: 8px;
+}
+
+textarea {
+    height: 65px;
+    resize: none;
+}
+
+form button {
+    align-self: flex-start;
+
+    margin-top: 20px;
+
+    border: none;
+    background: #ef4762;
+    color: white;
+
+    padding: 8px 18px;
+    border-radius: 20px;
+
+    font-size: 8px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 30px;
+
+    font-size: 8px;
+}
+
+footer span {
+    color: #ef4762;
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        width: 90%;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 8px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-box {
+        flex-direction: column;
+    }
+
+    .about-text,
+    .skills {
+        width: 100%;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        height: 180px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+
+</style>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Tolibboyev.</div>
+
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+                <a href="#">
+                    <i class="fa-regular fa-moon"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+
+    <section id="home" class="home">
+
+        <div class="hero">
+
+            <div class="avatar">
+                <span>👨🏻‍💻</span>
+            </div>
+
+            <h1>Elyor Tolibboyev</h1>
+            <p>I'm a <span>Web Developer</span></p>
+
+            <div class="social">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+
+            <a href="#contact" class="btn">Hire me</a>
+
+        </div>
+
+        <a href="#about" class="scroll">
+            <span>Scroll Down</span>
+            <i class="fa-solid fa-mouse"></i>
+        </a>
+
+    </section>
+
+
+    <section id="about" class="about section">
+
+        <h2>About Me</h2>
+
+        <div class="about-content">
+
+            <div class="big-avatar">
+                <span>👨🏻‍💻</span>
+            </div>
+
+            <div class="about-box">
+
+                <div class="about-text">
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Samarqand, Uzbekistan
+                    </p>
+
+                    <p>
+                        I am . Web developer from Uzbekistan.
+                        I'm 16 years old. I've been learning web development
+                        since 2026 and I have good experience in web site
+                        design and building and customization.
+                    </p>
+                </div>
+
+                <div class="skills">
+
+                    <div class="skill">
+                        <div>
+                            <b>HTML</b>
+                            <span>95%</span>
+                        </div>
+                        <div class="line">
+                            <span style="width:95%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <div>
+                            <b>CSS</b>
+                            <span>90%</span>
+                        </div>
+                        <div class="line">
+                            <span style="width:90%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <div>
+                            <b>BOOTSTRAP</b>
+                            <span>92%</span>
+                        </div>
+                        <div class="line">
+                            <span style="width:92%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <div>
+                            <b>JAVASCRIPT</b>
+                            <span>80%</span>
+                        </div>
+                        <div class="line">
+                            <span style="width:80%"></span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="stats">
+
+
+                    <div>
+                <i class="fa-regular fa-thumbs-up"></i>
+                <strong>999</strong>
+                <small>Lorem ipsum</small>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-mug-hot"></i>
+                <strong>999</strong>
+                <small>Lorem ipsum</small>
+            </div>
+
+            <div>
+                <i class="fa-regular fa-user"></i>
+                <strong>999</strong>
+                <small>Lorem ipsum</small>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-trophy"></i>
+                <strong>999</strong>
+                <small>Lorem ipsum</small>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="services section">
+
+        <h2>Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card blue">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit
+                    quos delectus et soluta!
+                </p>
+
+            </div>
+
+
+            <div class="service-card yellow">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+
+                <h3>Web Design</h3>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit
+                    quos delectus et soluta!
+                </p>
+
+            </div>
+
+
+            <div class="service-card red">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+
+                <h3>Responsive Design</h3>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit
+                    quos delectus et soluta!
+                </p>
+
+            </div>
+
+        </div>
+
+        <p class="custom">
+            Looking for a custom job?
+            <a href="#contact">Click here</a> to contact me 👋
+        </p>
+
+    </section>
+
+    <section id="portfolio" class="portfolio section">
+
+        <h2>Portfolio</h2>
+
+        <div class="portfolio-grid">
+
+            <a href="#" class="portfolio-item">
+                <div class="project project1">
+                    <div class="project-content">
+                        <h3>Travel Agency</h3>
+                        <p>Live the Real Life</p>
+                        <button>See more</button>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#" class="portfolio-item">
+                <div class="project project2">
+                    <div class="project-content">
+                        <h3>Programming</h3>
+                        <p>Kasbga yo'naltirilgan kurslar</p>
+                        <button>See more</button>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#" class="portfolio-item">
+                <div class="project project3">
+                    <div class="project-content">
+                        <h3>AI Project</h3>
+                        <p>Future Technology</p>
+                        <button>See more</button>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#" class="portfolio-item">
+                <div class="project project1">
+                    <div class="project-content">
+                        <h3>Travel Agency</h3>
+                        <p>Live the Real Life</p>
+                        <button>See more</button>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section id="contact" class="contact section">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                
+                <h4>Write me by Telegram</h4>
+                <p>
+                    <i class="fa-brands fa-telegram"></i>
+                    +998 91 553 60 69
+                </p>
+
+                <h4>Write me by mail</h4>
+                <p>
+                    <i class="fa-regular fa-envelope"></i>
+                   elyortolibboyev@mail.ru
+                </p>
+
+            </div>
+
+
+            <form>
+
+                <input type="email" placeholder="Email">
+
+                <input type="text" placeholder="Subject">
+
+                <textarea placeholder="Message"></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+        Made with <span>♥️</span> by Elyor Tolibboyev
+    </footer>
+
+</body>
+</html>
